@@ -33504,5 +33504,27 @@
     "start_date_local": "2026-11-16T12:58:21Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 65108.6,
+    "elevation_gain": 822.0,
+    "id": 21167174077,
+    "moving_time": 12535.0,
+    "raw_type": "Ride",
+    "start_date_local": "2026-11-29T09:53:24Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 788.1,
+    "elevation_gain": 7.0,
+    "id": 21168051289,
+    "moving_time": 173.0,
+    "raw_type": "Ride",
+    "start_date_local": "2026-11-29T15:59:25Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]

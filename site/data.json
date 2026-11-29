@@ -21321,6 +21321,20 @@
       "subtype": "Ride",
       "type": "Ride",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 9,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 15,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -38470,6 +38484,16 @@
           "distance": 5194.5,
           "elevation_gain": 76.0,
           "moving_time": 1153.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            21167174077,
+            21168051289
+          ],
+          "count": 2,
+          "distance": 65896.7,
+          "elevation_gain": 829.0,
+          "moving_time": 12708.0
         }
       },
       "WalkHike": {
@@ -38687,7 +38711,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T21:56:46.685930+00:00",
+  "generated_at": "2026-11-29T21:58:04.081436+00:00",
   "other_bucket": "OtherSports",
   "type_meta": {
     "GymCardio": {
