@@ -21370,6 +21370,20 @@
       "subtype": "Ride",
       "type": "Ride",
       "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 18,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 17,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -38565,6 +38579,15 @@
           "distance": 19899.5,
           "elevation_gain": 348.0,
           "moving_time": 4673.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            21424031383
+          ],
+          "count": 1,
+          "distance": 6275.3,
+          "elevation_gain": 60.0,
+          "moving_time": 1471.0
         }
       },
       "WalkHike": {
@@ -38787,11 +38810,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2137.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            21423467653
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2569.0
         }
       }
     }
   },
-  "generated_at": "2026-12-20T18:57:54.304975+00:00",
+  "generated_at": "2026-12-21T22:18:02.103045+00:00",
   "other_bucket": "OtherSports",
   "type_meta": {
     "GymCardio": {
